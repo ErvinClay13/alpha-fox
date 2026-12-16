@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Fox</title>
+<meta name="claude:search" content="The home page of Alpha Fox, a learning app for children ages 2 to 9 with letters, reading, math and games. It shows app screens, the animal characters, notes for parents and a contact address. Bright, storybook look with an orange fox on green hills.">
+<meta name="description" content="Alpha Fox is a playful learning app for children ages 2 to 9. Letters, reading, math and games, with no ads.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#2b1a0e;--orange:#e85d04;--deep:#b84300;--blue:#1d4ed8;--sky:#8fd6ff;--green:#2f9e44}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,6.4vw,64px)}h2{font-size:clamp(31px,4.6vw,44px)}h3{font-size:23px}
+p{margin:0}img{max-width:100%;height:auto;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.in{width:min(1160px,100%);margin:auto;padding-inline:20px}
+.hero{background:linear-gradient(#6cc5fb,var(--sky) 55%,#d8f3ff);position:relative;overflow:hidden}
+nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding-block:14px}
+nav b{font:800 26px "Baloo 2",sans-serif;margin-right:auto}
+nav a{font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:end;position:relative;z-index:2}
+.say{padding-block:40px 150px;align-self:center}.say p{font-size:20px;max-width:30em;margin-top:16px}
+.soon{display:inline-block;background:var(--orange);background:#b84300;color:#fff;font-weight:800;font-size:18px;padding:12px 24px;border-radius:99px;margin-top:26px}
+.fox{width:min(400px,100%);margin:auto auto 34px}
+.hills{position:absolute;inset:auto 0 -1px;width:100%;height:170px;z-index:1}
+.learn{background:var(--green);background:#237a35;color:#fff;padding-block:30px 72px}
+.learn ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.screens{background:#ffd43b;padding-block:68px}
+.row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(20px,calc((100% - 1120px)/2)) 14px}
+.row img{flex:none;width:230px;border-radius:24px;scroll-snap-align:center}
+.arrows{display:flex;gap:12px;justify-content:center;margin-top:10px}
+button{font:800 24px Nunito,sans-serif;width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer}
+.friends{padding-block:72px}
+.cast{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px;margin-top:30px;text-align:center}
+.cast img{height:150px;width:100%;object-fit:contain;margin-bottom:10px}.cast p{font-size:16px}
+.parents{background:#1d3fae;color:#fff;padding-block:72px}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center}
+.two ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:16px;font-size:18px}.two li b{display:block;font-size:20px}
+.two img{width:280px;border-radius:26px;margin:auto}
+footer{background:var(--ink);color:#fff;padding-block:48px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between}
+footer a{display:inline-block;padding-block:9px;overflow-wrap:anywhere}
+@media(max-width:820px){.learn ul{grid-template-columns:repeat(2,minmax(0,1fr))}.cast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.top,.two{grid-template-columns:minmax(0,1fr);gap:8px}.say{padding-block:18px 4px}.say p{font-size:18px}.soon{margin-top:18px}.fox{width:250px;margin-bottom:26px}.hills{height:110px}.learn ul{gap:22px}.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.two img{margin-top:30px}nav{gap:0 18px}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav class="in"><b>Alpha Fox</b><a href="#learn">What kids learn</a><a href="#screens">See the app</a><a href="#parents">For parents</a><a href="#contact">Contact</a></nav>
+  <div class="in top">
+    <div class="say">
+      <h1>Learning is an adventure with Alpha Fox</h1>
+      <p>A playful app for children ages 2 to 9, with letters, reading, math and games that grow with your child.</p>
+      <span class="soon">Coming soon to Google Play</span>
+    </div>
+    <img class="fox" src="img/fox.webp" width="412" height="512" alt="Alpha Fox, a smiling orange fox in a blue hoodie, waving hello">
+  </div>
+  <svg class="hills" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90Q200 0 460 80T900 50T1200 80V170H0Z" fill="#7ccf6b"/><path d="M0 120Q260 50 560 115T1200 100V170H0Z" fill="#237a35"/></svg>
+</header>
+
+<main>
+<section class="learn" id="learn"><div class="in">
+  <h2>What kids learn</h2>
+  <ul>
+    <li><h3>Letters and sounds</h3><p>Trace each letter and hear the sound it makes.</p></li>
+    <li><h3>Reading and spelling</h3><p>Sight words, rhymes, picture books and chapter stories.</p></li>
+    <li><h3>Math</h3><p>From counting to ten all the way to times tables.</p></li>
+    <li><h3>Everyday skills</h3><p>Telling time, counting coins, measuring and the months of the year.</p></li>
+    <li><h3>Science and the world</h3><p>Animals, weather, space, history and surprising facts.</p></li>
+    <li><h3>Spanish and French</h3><p>First words for greetings, colors, food and family.</p></li>
+  </ul>
+</div></section>
+
+<section class="screens" id="screens">
+  <div class="in"><h2>See the app</h2></div>
+  <div class="row" id="row" tabindex="0" aria-label="Pictures of the app">
+    <img src="img/screen-1.webp" width="540" height="960" alt="The world map, with a path winding between lands">
+    <img src="img/screen-2.webp" width="540" height="960" alt="A 3D running game where the child finds a letter">
+    <img src="img/screen-3.webp" width="540" height="960" alt="ABC Land, with colorful letters to trace">
+    <img src="img/screen-4.webp" width="540" height="960" alt="Math Mountain, with number blocks to count">
+    <img src="img/screen-5.webp" width="540" height="960" alt="A story page with a Read to me button">
+    <img src="img/screen-6.webp" width="540" height="960" alt="The Clock Tower, asking what time it is">
+    <img src="img/screen-7.webp" width="540" height="960" alt="Fox's Closet, with outfits to earn">
+    <img src="img/screen-8.webp" width="540" height="960" alt="The Parent Dashboard, showing progress">
+  </div>
+  <div class="arrows"><button id="prev" aria-label="Previous pictures">←</button><button id="next" aria-label="More pictures">→</button></div>
+</section>
+
+<section class="friends"><div class="in">
+  <h2>Meet the friends</h2>
+  <div class="cast">
+    <div><img src="img/mia.webp" alt="Mia, a bunny"><h3>Mia</h3><p>Loves letters</p></div>
+    <div><img src="img/ollie.webp" alt="Ollie, an owl"><h3>Ollie</h3><p>Teaches sounds</p></div>
+    <div><img src="img/toby.webp" alt="Toby, a turtle"><h3>Toby</h3><p>Counts everything</p></div>
+    <div><img src="img/pip.webp" alt="Pip, a puppy"><h3>Pip</h3><p>Spells words</p></div>
+    <div><img src="img/zara.webp" alt="Zara, a zebra"><h3>Zara</h3><p>Spots shapes</p></div>
+    <div><img src="img/sunny.webp" alt="Sunny, a star"><h3>Sunny</h3><p>Shares stories</p></div>
+  </div>
+</div></section>
+
+<section class="parents" id="parents"><div class="in two">
+  <div>
+    <h2>Made for kids, with parents in charge</h2>
+    <ul>
+      <li><b>No ads and no tracking</b>Children's names and progress stay on your device.</li>
+      <li><b>The right level</b>Choose your child's age, or take a quick check to skip ahead.</li>
+      <li><b>See what they're learning</b>The Parent Dashboard shows skills learned and what comes next.</li>
+      <li><b>Printable worksheets</b>Make practice pages to use away from the screen.</li>
+    </ul>
+  </div>
+  <img src="img/screen-8.webp" width="540" height="960" alt="" loading="lazy">
+</div></section>
+</main>
+
+<footer id="contact"><div class="in">
+  <div><h3>Alpha Fox</h3><p>A learning app for ages 2 to 9, by Ervin Clay</p></div>
+  <div><h3>Contact</h3><a href="mailto:apecode888@gmail.com">apecode888@gmail.com</a></div>
+  <div><h3>Privacy</h3><a href="privacy.html">Read the privacy policy</a></div>
+</div></footer>
+<script>{
+const row=document.getElementById('row'),go=d=>row.scrollBy({left:d*250,behavior:'smooth'});
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+row.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}};
+}</script>
+</body>
+</html>
